@@ -1,10 +1,89 @@
 <!doctype html>
-<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>OCB 5565 | Marine Primary Production</title>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OCB 5565 · Marine Primary Production</title>
 <style>
-*{box-sizing:border-box}body{margin:0;color:#183840;background:#f5f9f8;font:16px/1.6 system-ui,sans-serif;display:grid;grid-template-columns:270px minmax(0,1fr)}a{color:#08666d;text-underline-offset:.2em}a:focus-visible{outline:3px solid #a85e16;outline-offset:2px}aside{position:sticky;top:0;height:100vh;overflow:auto;background:#fff;border-right:1px solid #cbdedb;padding:1.2rem}nav a{display:block;font-size:.9rem;line-height:1.35;padding:.35rem 0}nav strong{display:block;margin-top:1rem}.wrap{width:min(980px,calc(100% - 2rem));margin:auto}header{color:#fff;background:radial-gradient(ellipse at top right,#287a7c,transparent 68%),#103c48;padding:3.5rem 0}h1,h2{font-family:Georgia,serif;line-height:1.12}h1{font-size:clamp(2.5rem,6vw,5rem);margin:.4rem 0}main{padding:2rem 0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}section{background:#fff;border:1px solid #cadfdb;border-radius:14px;margin-bottom:1rem;padding:1rem}ul{margin:0;padding-left:1.6rem}li{padding:.35rem 0}li:target,section:target{background:#e3f1ef}footer{padding:1rem 0;color:#46636a}@media(max-width:800px){body{display:block}aside{position:static;height:auto;border-bottom:1px solid #cbdedb}nav{max-height:12rem;overflow:auto}}@media(max-width:550px){.grid{grid-template-columns:1fr}}
+:root{color-scheme:light;font:16px/1.6 system-ui,sans-serif;color:#15363e;background:#f1f7f6}
+*{box-sizing:border-box}body{margin:0}a{color:#095f65;text-underline-offset:.22em}a:focus-visible{outline:3px solid #e6a44c;outline-offset:4px}
+.wrap{width:min(1060px,calc(100% - 2rem));margin:auto}.hero{color:#fff;background:radial-gradient(ellipse at right top,#24797b,transparent 65%),#103c48;padding:3.7rem 0 3.2rem}
+.hero p{max-width:60ch;color:#d5eceb}.eyebrow{font-weight:700;font-size:.83rem;letter-spacing:.15em;text-transform:uppercase}
+h1{font:700 clamp(2.5rem,7vw,5.2rem)/1.04 Georgia,serif;max-width:12em;margin:.5rem 0 1.1rem;letter-spacing:-.035em}
+h2{font:700 clamp(1.65rem,3vw,2.35rem)/1.15 Georgia,serif;margin:.25rem 0 .45rem}
+.hero small{display:inline-block;margin-top:1rem;padding:.3rem .75rem;border:1px solid #91c4c3;border-radius:2rem;color:#edfbfa}
+nav{background:#fff;border-bottom:1px solid #cbdedb}nav .wrap{display:flex;flex-wrap:wrap;gap:.25rem 1.35rem;padding:.85rem 0;font-size:.95rem}
+main{padding:2rem 0 3rem}.overview{max-width:68ch;margin-bottom:1.6rem}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.15rem}
+.module{background:#fff;border:1px solid #cadfdb;border-radius:16px;padding:1.25rem;scroll-margin-top:1rem}
+.module p{margin:0 0 .9rem;color:#44636a}.num{color:#12646a}.module ul{list-style:none;margin:0;padding:0}
+.module li{display:grid;grid-template-columns:1.95rem 1fr auto;align-items:baseline;gap:.55rem;border-top:1px solid #e0ecea;padding:.65rem 0}
+.label,.type{color:#44636a;font-size:.82rem;font-weight:650;font-variant-numeric:tabular-nums}
+.note{margin-top:1rem;color:#44636a;font-size:.9rem}footer{padding:1rem 0 2rem;color:#44636a;border-top:1px solid #cbdedb}
+@media(max-width:730px){.grid{grid-template-columns:1fr}.hero{padding:2.2rem 0}nav .wrap{gap:.4rem 1rem}}
+.book-layout{display:grid;grid-template-columns:270px minmax(0,1fr);min-height:100vh}
+.course-sidebar{position:sticky;top:0;height:100vh;overflow:auto;background:#fff;border-right:1px solid #cbdedb;padding:1.2rem}
+.course-brand{display:block;color:#103c48;text-decoration:none;font-weight:800;border-bottom:1px solid #e0ecea;padding-bottom:.85rem}
+.course-brand span{display:block;font-weight:500}
+.course-sidebar nav{border:0;padding:.5rem 0}
+.course-sidebar nav a{display:block;text-decoration:none;padding:.34rem .32rem;border-radius:5px;font-size:.9rem;line-height:1.4}
+.course-sidebar nav a:hover{background:#edf7f5;text-decoration:underline}
+.course-sidebar nav a span{font-weight:700;margin-right:.2rem}
+.nav-label{margin:.9rem 0 .25rem;font-size:.78rem;font-weight:750;text-transform:uppercase;letter-spacing:.08em}
+.course-info{display:grid;gap:1.1rem;grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:2rem}
+.course-info section{padding:1rem;background:white;border:1px solid #cadfdb;border-radius:12px}
+.course-info h2{font-size:1.32rem}.course-info p{margin:0}.lecture-heading{margin-bottom:1rem}
+li:target{background:#edf7f5}
+@media(max-width:850px){.book-layout{display:block}.course-sidebar{position:static;height:auto;border-right:0;border-bottom:1px solid #cbdedb}.course-sidebar nav{max-height:12rem;overflow:auto}.course-info{grid-template-columns:1fr}}
 </style>
-<aside><strong>OCB 5565</strong><br>Marine Primary Production<nav aria-label="Course contents"><strong>About</strong><a href="#overview">Course overview</a><a href="#instructor">Instructor</a><a href="#syllabus">Syllabus and schedule</a><strong>Lectures</strong><a href="#lecture-01">01 Course overview: Marine primary production</a><a href="#lecture-02">02 Ocean properties and primary producers</a><a href="#lecture-03">03 Phytoplankton taxonomy and functional groups</a><a href="#lecture-04">04 Reproduction, life cycles, and functional traits</a><a href="#lecture-05">05 Major phytoplankton groups</a><a href="#lecture-06">06 Cell cycle, reproduction, and growth</a><a href="#lecture-07">07 Phytoplankton cellular structure and photosynthesis</a><a href="#lecture-08">08 Photosynthesis and environmental controls</a><a href="#lecture-09">09 Nutrient acquisition and uptake kinetics</a><a href="#lecture-10">10 Nutrient limitation and resource competition</a><a href="#lecture-11">11 Phytoplankton dynamics in the coastal ocean</a><a href="#lecture-12">12 Measuring marine primary productivity</a><a href="#lecture-13">13 Primary production in temperate seas</a><a href="#lecture-15">15 Primary production in polar seas</a><a href="#lecture-16">16 Macroalgae and marine flowering plants</a><a href="#lecture-17">17 Harmful algal blooms</a></nav></aside>
-<div><header><div class="wrap"><div>FLORIDA STATE UNIVERSITY &middot; OCB 5565 &middot; FALL 2026</div><h1>Marine Primary Production</h1><p>How marine primary producers grow, what controls their productivity, and how we observe it from cells to ocean basins.</p></div></header>
-<main class="wrap"><section id="overview"><h2>Course overview</h2><p>Explore the diversity of marine primary producers and connect cellular processes to patterns in coastal and open-ocean ecosystems.</p></section><div class="grid"><section id="instructor"><h2>Instructor</h2><p>Dr. Bingqing Liu<br>Department of Earth, Ocean and Atmospheric Science, Florida State University</p></section><section id="syllabus"><h2>Syllabus and schedule</h2><p>Enrolled students should consult <a href="https://canvas.fsu.edu/">FSU Canvas</a> for the official syllabus, course schedule, and graded work.</p></section></div>
-<h2>Lectures</h2><p>See Canvas for course materials.</p><div class="grid"><section><small>MODULE 01</small><h2>Foundations &amp; diversity</h2><ol start="1"><li id="lecture-01" value="1">Course overview: Marine primary production</li><li id="lecture-02" value="2">Ocean properties and primary producers</li><li id="lecture-03" value="3">Phytoplankton taxonomy and functional groups</li><li id="lecture-04" value="4">Reproduction, life cycles, and functional traits</li><li id="lecture-05" value="5">Major phytoplankton groups</li></ol></section><section><small>MODULE 02</small><h2>Physiology &amp; resources</h2><ol start="6"><li id="lecture-06" value="6">Cell cycle, reproduction, and growth</li><li id="lecture-07" value="7">Phytoplankton cellular structure and photosynthesis</li><li id="lecture-08" value="8">Photosynthesis and environmental controls</li><li id="lecture-09" value="9">Nutrient acquisition and uptake kinetics</li><li id="lecture-10" value="10">Nutrient limitation and resource competition</li></ol></section><section><small>MODULE 03</small><h2>Measurement &amp; ecosystems</h2><ol start="11"><li id="lecture-11" value="11">Phytoplankton dynamics in the coastal ocean</li><li id="lecture-12" value="12">Measuring marine primary productivity</li><li id="lecture-13" value="13">Primary production in temperate seas</li><li id="lecture-15" value="15">Primary production in polar seas</li></ol></section><section><small>MODULE 04</small><h2>Macroalgae &amp; blooms</h2><ol start="16"><li id="lecture-16" value="16">Macroalgae and marine flowering plants</li><li id="lecture-17" value="17">Harmful algal blooms</li></ol></section></div></main>
-<footer class="wrap">Florida State University &middot; Earth, Ocean and Atmospheric Science</footer></div></html>
+</head>
+<body><div class="book-layout"><aside class="course-sidebar" aria-label="Course navigation"><a class="course-brand" href="#course">OCB 5565<span>Marine Primary Production</span></a><nav aria-label="Course contents"><div class="nav-label">About</div><a href="#overview-title">Course overview</a><a href="#instructor">Instructor</a><a href="#syllabus">Syllabus and course schedule</a><div class="nav-label">Lectures</div><a href="#lecture-01"><span>01</span> Course overview: Marine primary production</a><a href="#lecture-02"><span>02</span> Ocean properties and primary producers</a><a href="#lecture-03"><span>03</span> Phytoplankton taxonomy and functional groups</a><a href="#lecture-04"><span>04</span> Reproduction, life cycles, and functional traits</a><a href="#lecture-05"><span>05</span> Major phytoplankton groups</a><a href="#lecture-06"><span>06</span> Cell cycle, reproduction, and growth</a><a href="#lecture-07"><span>07</span> Phytoplankton cellular structure and photosynthesis</a><a href="#lecture-08"><span>08</span> Photosynthesis and environmental controls</a><a href="#lecture-09"><span>09</span> Nutrient acquisition and uptake kinetics</a><a href="#lecture-10"><span>10</span> Nutrient limitation and resource competition</a><a href="#lecture-11"><span>11</span> Phytoplankton dynamics in the coastal ocean</a><a href="#lecture-12"><span>12</span> Measuring marine primary productivity</a><a href="#lecture-13"><span>13</span> Primary production in temperate seas</a><a href="#lecture-15"><span>15</span> Primary production in polar seas</a><a href="#lecture-16"><span>16</span> Macroalgae and marine flowering plants</a><a href="#lecture-17"><span>17</span> Harmful algal blooms</a></nav></aside><div class="book-content">
+<header class="hero"><div class="wrap">
+<div class="eyebrow">Florida State University · OCB 5565 · Fall 2026</div>
+<h1>Marine Primary Production</h1>
+<p>How marine primary producers grow, what controls their productivity, and how we observe it from cells to ocean basins.</p>
+<div>Instructor: Dr. Bingqing Liu</div>
+
+</div></header>
+
+<main class="wrap" id="course">
+<section class="overview" aria-labelledby="overview-title"><h2 id="overview-title">Explore the course</h2>
+<p>Start with the diversity of marine primary producers, then connect cellular processes to patterns in the coastal and open ocean. Use the lecture PDFs for review. For current course policies and graded work, consult Canvas.</p></section>
+<div class="course-info">
+<section id="instructor" aria-labelledby="instructor-title"><h2 id="instructor-title">Instructor</h2><p>Dr. Bingqing Liu · Department of Earth, Ocean and Atmospheric Science, Florida State University.</p></section>
+<section id="syllabus" aria-labelledby="syllabus-title"><h2 id="syllabus-title">Syllabus and course schedule</h2><p>Enrolled students should consult the OCB 5565 Canvas course for the official syllabus, schedule, and assignment instructions.</p></section>
+</div><h2 class="lecture-heading">Lectures</h2><div class="grid">
+<section class="module" id="foundations" aria-labelledby="foundations-title"><div class="eyebrow num">Module 01</div>
+<h2 id="foundations-title">Foundations &amp; diversity</h2><p>From ocean properties to the diversity and life cycles of primary producers.</p><ul>
+<li id="lecture-01"><span class="label">01</span><a href="slides/lecture-01.pdf">Course overview: Marine primary production</a><span class="type">PDF</span></li>
+<li id="lecture-02"><span class="label">02</span><a href="slides/lecture-02.pdf">Ocean properties and primary producers</a><span class="type">PDF</span></li>
+<li id="lecture-03"><span class="label">03</span><a href="slides/lecture-03.pdf">Phytoplankton taxonomy and functional groups</a><span class="type">PDF</span></li>
+<li id="lecture-04"><span class="label">04</span><a href="slides/lecture-04.pdf">Reproduction, life cycles, and functional traits</a><span class="type">PDF</span></li>
+<li id="lecture-05"><span class="label">05</span><a href="slides/lecture-05.pdf">Major phytoplankton groups</a><span class="type">PDF</span></li>
+</ul></section>
+<section class="module" id="physiology" aria-labelledby="physiology-title"><div class="eyebrow num">Module 02</div>
+<h2 id="physiology-title">Physiology &amp; resources</h2><p>Follow the roles of light, growth, and nutrients in phytoplankton production.</p><ul>
+<li id="lecture-06"><span class="label">06</span><a href="slides/lecture-06.pdf">Cell cycle, reproduction, and growth</a><span class="type">PDF</span></li>
+<li id="lecture-07"><span class="label">07</span><a href="slides/lecture-07.pdf">Phytoplankton cellular structure and photosynthesis</a><span class="type">PDF</span></li>
+<li id="lecture-08"><span class="label">08</span><a href="slides/lecture-08.pdf">Photosynthesis and environmental controls</a><span class="type">PDF</span></li>
+<li id="lecture-09"><span class="label">09</span><a href="slides/lecture-09.pdf">Nutrient acquisition and uptake kinetics</a><span class="type">PDF</span></li>
+<li id="lecture-10"><span class="label">10</span><a href="slides/lecture-10.pdf">Nutrient limitation and resource competition</a><span class="type">PDF</span></li>
+</ul></section>
+<section class="module" id="ecosystems" aria-labelledby="ecosystems-title"><div class="eyebrow num">Module 03</div>
+<h2 id="ecosystems-title">Measurement &amp; ecosystems</h2><p>Compare methods and explore coastal, temperate, and polar marine systems.</p><ul>
+<li id="lecture-11"><span class="label">11</span><a href="slides/lecture-11.pdf">Phytoplankton dynamics in the coastal ocean</a><span class="type">PDF</span></li>
+<li id="lecture-12"><span class="label">12</span><a href="slides/lecture-12.pdf">Measuring marine primary productivity</a><span class="type">PDF</span></li>
+<li id="lecture-13"><span class="label">13</span><a href="slides/lecture-13.pdf">Primary production in temperate seas</a><span class="type">PDF</span></li>
+<li id="lecture-15"><span class="label">15</span><a href="slides/lecture-15.pdf">Primary production in polar seas</a><span class="type">PDF</span></li>
+</ul><div class="note">Lecture 14 materials are not available on this site.</div></section>
+<section class="module" id="algae" aria-labelledby="algae-title"><div class="eyebrow num">Module 04</div>
+<h2 id="algae-title">Macroalgae &amp; blooms</h2><p>Explore larger marine producers and the ecology of harmful algal blooms.</p><ul>
+<li id="lecture-16"><span class="label">16</span><a href="slides/lecture-16.pdf">Macroalgae and marine flowering plants</a><span class="type">PDF</span></li>
+<li id="lecture-17"><span class="label">17</span><a href="slides/lecture-17.pdf">Harmful algal blooms</a><span class="type">PDF</span></li>
+</ul></section>
+</div>
+</main>
+<footer><div class="wrap">Department of Earth, Ocean and Atmospheric Science · Florida State University</div></footer>
+</div></div></body>
+</html>
+
+
